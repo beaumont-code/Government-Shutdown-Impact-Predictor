@@ -7,6 +7,8 @@ import folium
 from folium import plugins
 from utils.config import DATA_PATHS
 
+import utils.transport
+import utils.session
 class Dashboard(QWidget):
     def __init__(self):
         super().__init__()
